@@ -1,4 +1,4 @@
-Branch Naming
+## Branch Naming
 
 Branches created should be named using the following format:
 {story type}-{story summary}-{pivotal tracker id}
@@ -9,5 +9,5 @@ ft == Feature
 bg == Bug
 ch == Chore
 story summary - Short 2-3 words summary about what the branch contains
-Example
+### Example
 ft-description
